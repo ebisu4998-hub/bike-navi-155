@@ -1,0 +1,28 @@
+services:
+  valhalla:
+    image: ghcr.io/gis-ops/docker-valhalla/valhalla:latest
+    container_name: bike-navi-valhalla
+    ports:
+      - "8002:8002"
+    volumes:
+      - ./custom_files:/custom_files
+    environment:
+      tile_urls: https://download.geofabrik.de/asia/japan/kanto-latest.osm.pbf
+      use_tiles_ignore_pbf: "True"
+      force_rebuild: "False"
+      build_elevation: "False"
+      build_admins: "True"
+      build_time_zones: "True"
+    restart: unless-stopped
+
+  web:
+    image: nginx:alpine
+    container_name: bike-navi-web
+    ports:
+      - "8080:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ../public:/usr/share/nginx/html:ro
+    depends_on:
+      - valhalla
+    restart: unless-stopped
