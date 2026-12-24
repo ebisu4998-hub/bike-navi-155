@@ -1,0 +1,7 @@
+node_modules/
+.next/
+out/
+.DS_Store
+*.log
+self-host/custom_files/*
+!self-host/custom_files/.gitkeep
