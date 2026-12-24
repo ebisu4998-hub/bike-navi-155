@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Bike Navi 155 プライバシーポリシー</title>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        background: #ffffff;
+        color: #1a1a1a;
+        font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP",
+          "Yu Gothic", sans-serif;
+        line-height: 1.75;
+      }
+      main {
+        max-width: 46rem;
+        margin: 0 auto;
+        padding: 1.25rem 1.1rem 3rem;
+      }
+      h1 {
+        margin: 0 0 0.75rem;
+        font-size: 1.55rem;
+        line-height: 1.35;
+      }
+      h2 {
+        margin: 1.8rem 0 0.6rem;
+        font-size: 1.15rem;
+        line-height: 1.4;
+      }
+      p,
+      li {
+        font-size: 1rem;
+      }
+      p {
+        margin: 0.55rem 0;
+      }
+      ul {
+        margin: 0.4rem 0 0.8rem;
+        padding-left: 1.3rem;
+      }
+      li {
+        margin: 0.35rem 0;
+      }
+      a {
+        color: #0b57d0;
+      }
+      .meta {
+        color: #333333;
+      }
+      .back {
+        display: inline-block;
+        margin: 0 0 1rem;
+        font-weight: 700;
+      }
+      .back-bottom {
+        margin-top: 2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="back" href="/">トップ画面へ戻る</a>
+      <h1>Bike Navi 155 プライバシーポリシー</h1>
+      <p class="meta">制定日：2026年12月23日</p>
+      <p class="meta">開発者：Red Chili</p>
+      <p class="meta">お問い合わせ：<a href="mailto:ebisu4998@gmail.com">ebisu4998@gmail.com</a></p>
+
+      <h2>1. はじめに</h2>
+      <p>本ポリシーは、Red Chili（以下「開発者」）が提供する Android アプリおよびウェブアプリ「Bike Navi 155」（以下「本アプリ」）における情報の取り扱いを説明するものです。</p>
+
+      <h2>2. アカウント登録・広告・解析について</h2>
+      <ul>
+        <li>本アプリはアカウント登録やログインを必要としません。</li>
+        <li>広告は表示しません。</li>
+        <li>アクセス解析・行動追跡・広告用の SDK は使用していません。</li>
+        <li>開発者が利用者の個人情報を収集・保存・販売・第三者へ提供することはありません。</li>
+      </ul>
+
+      <h2>3. 位置情報（GPS）</h2>
+      <ul>
+        <li>本アプリは、現在地の表示、ルート検索の出発地、ナビゲーション中の位置追従のために、端末の位置情報（GPS）を利用します。</li>
+        <li>位置情報は、利用者が端末の許可ダイアログで許可した場合にのみ取得します。</li>
+        <li>位置情報の取得は、本アプリを画面に表示して使っている間に行われます（アプリの起動時・「現在地」ボタンの操作時・ナビゲーション中）。本アプリはバックグラウンドでの位置情報取得を行いません。</li>
+        <li>取得した位置情報は端末内で処理され、開発者のサーバーに保存されることはありません。ただし、ルート検索の際には、出発地（現在地）と目的地の緯度・経度がルート計算のために送信されます（第4項）。</li>
+        <li>位置情報の許可は、端末の「設定 > アプリ > Bike Navi 155 > 権限」からいつでも変更できます。許可しない場合、現在地を使った機能は利用できません。</li>
+      </ul>
+
+      <h2>4. 外部サービスへの通信</h2>
+      <p>本アプリは、機能の提供のために次の外部サービスと通信します。通信時には、各サービスの運営者に IP アドレスや端末のブラウザ情報（User-Agent）などが通常のウェブ通信として届きます。</p>
+      <ul>
+        <li>ルート検索（既定）：本アプリのサーバー（bike-navi-155.apps.grok.bot の /api/route。公開の Valhalla ルート計算サービスへ中継）／送信内容：出発地と目的地の緯度・経度、道路の設定（下道優先／高速・有料OK）</li>
+        <li>ルート検索（予備）：本アプリのサーバー（/valhalla/route）／送信内容：同上</li>
+        <li>ルート検索（設定で指定した場合）：利用者が設定画面で入力した Valhalla の URL／送信内容：同上</li>
+        <li>住所検索（目的地の検索）：本アプリのサーバー（/api/geocode）。失敗した場合は国土地理院の住所検索（msearch.gsi.go.jp）／送信内容：入力・貼り付けした住所の文字列</li>
+        <li>地図の表示：OpenStreetMap の地図タイル（tile.openstreetmap.org）、国土地理院の地図タイル（cyberjapandata.gsi.go.jp）／送信内容：表示している地図の範囲（タイルの要求）</li>
+        <li>本アプリのサーバーでのデータの保存・利用については、ホスティング事業者の取り扱いに従います。開発者は、送信された位置・住所を利用者の識別や追跡のために利用しません。</li>
+      </ul>
+      <p>外部サービスのポリシーリンク：</p>
+      <ul>
+        <li>OpenStreetMap Foundation：<a href="https://osmfoundation.org/wiki/Privacy_Policy">https://osmfoundation.org/wiki/Privacy_Policy</a></li>
+        <li>国土地理院 サイトポリシー：<a href="https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html">https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html</a></li>
+      </ul>
+
+      <h2>5. クリップボード</h2>
+      <ul>
+        <li>「貼付」ボタンを押したときに、目的地の住所を入力するためにクリップボードの内容を読み取ります。読み取った内容は住所検索にのみ使い、保存・送信は住所検索に必要な範囲に限ります。</li>
+      </ul>
+
+      <h2>6. 端末内に保存する情報</h2>
+      <ul>
+        <li>設定（高速・有料道路を使うかどうか、音声案内のオン／オフ、任意で入力した Valhalla の URL）は、端末内（アプリ内の保存領域）にのみ保存されます。</li>
+        <li>アプリをアンインストールするか、アプリのデータを消去すると、これらの設定も削除されます。</li>
+      </ul>
+
+      <h2>7. 音声案内・画面</h2>
+      <ul>
+        <li>音声案内には端末の音声読み上げ機能（Android の TextToSpeech）を使います。</li>
+        <li>ナビゲーション中は、画面が消えないようにすることがあります。</li>
+      </ul>
+
+      <h2>8. お子様の利用</h2>
+      <p>本アプリは特定の年齢層を対象としたものではなく、子どもから意図的に個人情報を集めることはありません。</p>
+
+      <h2>9. 安全上のご注意</h2>
+      <p>ナビゲーションは補助的な案内です。走行中の操作は避け、道路交通法と実際の交通規制に従ってください。</p>
+
+      <h2>10. 本ポリシーの変更</h2>
+      <p>本ポリシーは、必要に応じて変更することがあります。変更した場合は、このページでお知らせします。</p>
+
+      <h2>11. お問い合わせ</h2>
+      <p>開発者：Red Chili</p>
+      <p>メール：<a href="mailto:ebisu4998@gmail.com">ebisu4998@gmail.com</a></p>
+
+      <h2>English summary</h2>
+      <p>Bike Navi 155 (developer: Red Chili, contact: ebisu4998@gmail.com), effective 2026-12-23.</p>
+      <ul>
+        <li>No account or sign-in, no ads, no analytics or tracking SDKs. The developer does not collect, store, sell, or share personal data.</li>
+        <li>Location (GPS) is used only while the app is in the foreground: at launch, when you tap "current location", and during navigation. There is no background location access. Location stays on the device except that the start (current location) and destination coordinates are sent for route calculation.</li>
+        <li>Route calculation goes to the app's server (bike-navi-155.apps.grok.bot), which relays to a public Valhalla routing service, or to a Valhalla URL you set yourself. Address search sends the entered address text to the app's server, or to the GSI (Geospatial Information Authority of Japan) address search as a fallback. Map tiles are loaded from OpenStreetMap or GSI, which receive the viewed map area plus the usual connection data (IP address, user agent).</li>
+        <li>The Paste button reads the clipboard only when tapped, to fill in a destination address.</li>
+        <li>Settings (road preference, voice on/off, optional custom routing URL) are stored only on the device.</li>
+        <li>Questions: ebisu4998@gmail.com</li>
+      </ul>
+
+      <p class="back-bottom"><a class="back" href="/">トップ画面へ戻る</a></p>
+    </main>
+  </body>
+</html>
